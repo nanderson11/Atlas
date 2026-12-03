@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.16.3 - December 2, 2026
+### Changed
+- Retail: Updated TOC to 12.1.7
+
 ## 3.16.2 - November 2, 2026
 ### Added
 - Retail: Added The Unbinding of Kith'ix
